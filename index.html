@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Каталог комплектующих</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+            padding: 40px 20px;
+            color: #1f2937;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h1 {
+            margin-bottom: 24px;
+            font-size: 28px;
+        }
+
+        .catalog-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+            gap: 20px;
+        }
+
+        .product-card {
+            background: #ffffff;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .product-img {
+            width: 100%;
+            height: 160px;
+            background-color: #e5e7eb;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #6b7280;
+            font-size: 14px;
+            margin-bottom: 16px;
+        }
+
+        .product-category {
+            font-size: 12px;
+            text-transform: uppercase;
+            color: #3b82f6;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .product-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .product-specs {
+            font-size: 13px;
+            color: #6b7280;
+            margin-bottom: 20px;
+            line-height: 1.4;
+        }
+
+        .product-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-top: 1px solid #f3f4f6;
+            padding-top: 14px;
+        }
+
+        .product-price {
+            font-size: 20px;
+            font-weight: 700;
+        }
+
+        .buy-btn {
+            background-color: #2563eb;
+            color: #ffffff;
+            border: none;
+            padding: 10px 16px;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s;
+        }
+
+        .buy-btn:hover {
+            background-color: #1d4ed8;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Комплектующие для ПК</h1>
+
+    <div class="catalog-grid">
+        <div class="product-card">
+            <div>
+                <div class="product-img">Фото видеокарты</div>
+                <div class="product-category">Видеокарта</div>
+                <h2 class="product-title">NVIDIA GeForce RTX 4070</h2>
+                <p class="product-specs">12 ГБ GDDR6X, 192-бит, PCI-E 4.0, 2 вентилятора</p>
+            </div>
+            <div class="product-footer">
+                <span class="product-price">65 000 ₽</span>
+                <button class="buy-btn">В корзину</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div>
+                <div class="product-img">Фото процессора</div>
+                <div class="product-category">Процессор</div>
+                <h2 class="product-title">AMD Ryzen 7 7800X3D</h2>
+                <p class="product-specs">8 ядер, 16 потоков, 4.2 ГГц, кэш L3 96 МБ, AM5</p>
+            </div>
+            <div class="product-footer">
+                <span class="product-price">42 500 ₽</span>
+                <button class="buy-btn">В корзину</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div>
+                <div class="product-img">Фото ОЗУ</div>
+                <div class="product-category">Оперативная память</div>
+                <h2 class="product-title">Kingston Fury Beast 32 ГБ</h2>
+                <p class="product-specs">DDR5, 2x16 ГБ, 6000 МГц, тайминги CL36</p>
+            </div>
+            <div class="product-footer">
+                <span class="product-price">13 200 ₽</span>
+                <button class="buy-btn">В корзину</button>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <div>
+                <div class="product-img">Фото SSD</div>
+                <div class="product-category">Накопитель SSD</div>
+                <h2 class="product-title">Samsung 990 PRO 1 ТБ</h2>
+                <p class="product-specs">M.2 NVMe, PCI-E 4.0 x4, чтение до 7450 МБ/с</p>
+            </div>
+            <div class="product-footer">
+                <span class="product-price">11 900 ₽</span>
+                <button class="buy-btn">В корзину</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
